@@ -38,7 +38,7 @@ const projects = [
     image: project3,
     tech: ["React", "Tailwind CSS", "Framer Motion"],
     github: "https://github.com/HarshathBashaF",
-    live: "#",
+    live: "https://harshathbasha.netlify.app/",
   },
 ];
 
